@@ -1,0 +1,8 @@
+1. ¿Qué es el login en una aplicación?
+El login es el proceso que permite identificar a un usuario antes de ingresar a una aplicación. Sirve para verificar quién está intentando acceder y darle únicamente los permisos que le corresponden dentro del sistema.
+
+2. ¿Por qué algunas rutas deben estar protegidas?
+Algunas rutas deben estar protegidas porque contienen información o funciones que no deben estar disponibles para cualquier persona. De esta forma se evita que usuarios no autorizados puedan consultar, modificar o eliminar información importante.
+
+3. ¿Qué tipo de información no debería exponerse públicamente?
+No deberían exponerse públicamente contraseñas, documentos de identidad, números de teléfono, direcciones, correos personales, tokens, claves de API ni cualquier otro dato sensible que pueda afectar la privacidad o la seguridad de la comunidad.

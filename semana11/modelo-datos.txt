@@ -1,0 +1,24 @@
+Entidad: Solicitud
+
+Campos principales:
+- id
+- asunto
+- descripcion
+- estado
+- fecha_creacion
+
+Propósito:
+Registrar las solicitudes o necesidades reportadas por la comunidad para hacer seguimiento a su atención.
+
+
+Entidad: Seguimiento
+
+Campos principales:
+- id
+- solicitud_id
+- responsable
+- observacion
+- fecha_actualizacion
+
+Propósito:
+Guardar las acciones realizadas sobre cada solicitud y registrar el avance de su proceso.

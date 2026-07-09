@@ -1,0 +1,7 @@
+La interfaz tendría una página principal donde los ciudadanos puedan registrar una nueva causa mediante un formulario con campos como nombre de la causa, descripción y categoría.
+
+También mostraría un listado de las causas activas para que cualquier usuario pueda conocerlas y consultar su información.
+
+Cada causa tendría un botón para brindar apoyo y un contador visible que indique cuántos apoyos ha recibido hasta el momento.
+
+La interfaz sería sencilla, fácil de navegar y solo mostraría información pública de las causas, protegiendo siempre los datos personales de los usuarios.
